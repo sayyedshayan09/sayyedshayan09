@@ -1,16 +1,24 @@
-## Hi there 👋
+# Hi, I'm Shayan Sayyed 👋
 
-<!--
-**sayyedshayan09/sayyedshayan09** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+B.Tech student in Artificial Intelligence & Data Science | Diploma in AI & ML
 
-Here are some ideas to get you started:
+📍 Kalyan, Maharashtra, India
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## About me
+- 🎓 Pursuing B.Tech in AI & Data Science
+- 📱 Completed a Mobile Application Development internship at V2V, Kalyan
+- 🌱 Currently learning Python & Data Science
+- 🎯 Looking for internships in AI/ML, Data Analytics and Python development
+
+## Featured project
+🌍 Tribal Language Translator: translates between English and Indian tribal languages with voice input and audio output
+https://github.com/sayyedshayan09/tribal-language-translator
+
+## Skills I'm learning
+Python | HTML | CSS | JavaScript | PHP | MySQL | Machine Learning | Prompt Engineering
+
+## Connect with me
+- 📧 sayyedshayan09@gmail.com
+- 💼 LinkedIn: www.linkedin.com/in/shayansayyed
+
+![GitHub stats](https://github-readme-stats.vercel.app/api?username=sayyedshayan09&show_icons=true)
